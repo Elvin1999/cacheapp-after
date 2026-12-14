@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  cacheLife:{
+    catalog:{
+      stale:30,
+      revalidate:15,
+      expire:3600
+    },
+    
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {
